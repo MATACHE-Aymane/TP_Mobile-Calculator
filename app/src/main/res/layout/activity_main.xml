@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    tools:context=".MainActivity">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:id="@+id/main_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <ImageButton
+                android:id="@+id/btn_open"
+                android:layout_width="75dp"
+                android:layout_height="75dp"
+                android:layout_margin="5dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/menu"
+                app:tint="#FFFFFF" />
+
+            <TextView
+                android:id="@+id/minDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center_vertical|end"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:textSize="30sp"
+                android:textColor="#FFFFFF"/>
+
+            <EditText
+                android:id="@+id/display"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ems="10"
+                android:gravity="center_vertical|end"
+                android:singleLine="false"
+                android:inputType="text"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:text="0"
+                android:focusable="false"
+                android:clickable="false"
+                android:textSize="60sp"
+                android:textColor="#FFFFFF"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="2"
+            android:backgroundTint="#716F6F"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPercent"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="mod"
+                    android:onClick="addModulo"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="20sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnClear"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:onClick="clearDisplay"
+                    android:text="C"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnDelete"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="⌫"
+                    android:onClick="deleteDisplay"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnDivision"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="÷"
+                    android:onClick="addDivision"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn7"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="7"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="8"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="9"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnMultip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="×"
+                    android:onClick="addMultip"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="4"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="5"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="6"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnMinus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="-"
+                    android:onClick="addMinus"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="1"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="2"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btn3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="3"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnPlus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:onClick="addPlus"
+                    android:text="+"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+                <Button
+                    android:id="@+id/btnOppos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:text="±"
+                    android:onClick="addOppos"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+                <Button
+                    android:id="@+id/btn0"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addToDisplay"
+                    android:text="0"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnPoint"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#A22701"
+                    android:onClick="addDecimal"
+                    android:text="."
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+                <Space
+                    android:layout_width="5dp"
+                    android:layout_height="match_parent" />
+
+                <Button
+                    android:id="@+id/btnEqual"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#B6620F"
+                    android:text="="
+                    android:onClick="addEqual"
+                    android:textColor="#FFFFFF"
+                    android:textColorLink="#090909"
+                    android:textSize="34sp"
+                    app:cornerRadius="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#1E1C24"
+        app:headerLayout="@layout/nav_header"
+        app:itemIconTint="#FFFFFF"
+        app:itemTextColor="#FFFFFF"
+        app:menu="@menu/main_menu"/>
+
+</androidx.drawerlayout.widget.DrawerLayout>

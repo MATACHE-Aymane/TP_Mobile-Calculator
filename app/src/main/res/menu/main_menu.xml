@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="Calculatrice" >
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/standard"
+                    android:title="Standard"
+                    android:icon="@drawable/outline_calculate_24" />
+                <item
+                    android:id="@+id/scientifique"
+                    android:title="Scientifique"
+                    android:icon="@drawable/science" />
+            </group>
+        </menu>
+    </item>
+    <item android:title="Convertisseur" >
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/Volume"
+                    android:title="Volume"
+                    android:icon="@drawable/volume" />
+                <item
+                    android:id="@+id/temperature"
+                    android:title="temperature"
+                    android:icon="@drawable/temperature" />
+                <item
+                    android:id="@+id/Weight"
+                    android:title="Weight and masse"
+                    android:icon="@drawable/weight" />
+            </group>
+        </menu>
+    </item>
+
+
+</menu>
